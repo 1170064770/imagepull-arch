@@ -7,5 +7,5 @@
 #node:22-alpine
 
 
-hub-mirrors.alauda.cn/mgle/standalone-db-migrator:v2.12.0
+mgle/standalone-db-migrator:v2.12.0
 alaudadockerhub/chartmuseum2oci:v1.1.0-g41baf1e
